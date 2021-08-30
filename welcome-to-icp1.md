@@ -7,3 +7,8 @@ Firstly, a GitHub account has to be created. I already have a git account so I a
 Now using the head element type hello web in the HTML template.
 Lastly, push all the changes saved into the repository using the "git push origin main" where it is pushed to the main branch.
 ![](https://github.com/anudeepreddythippireddy/icp1/blob/main/Webprogramming%20fall%202021/icp1/documentaion/Screenshot%20(156).png)
+
+Now create a branch called "newbranch" and then make a pull request to merge onto the main branch.
+![](https://github.com/anudeepreddythippireddy/icp1/blob/main/Webprogramming%20fall%202021/icp1/documentaion/Screenshot%20(157).png)
+https://github.com/anudeepreddythippireddy/icp1/blob/main/Webprogramming%20fall%202021/icp1/documentaion/Screenshot%20(158).png
+https://github.com/anudeepreddythippireddy/icp1/blob/main/Webprogramming%20fall%202021/icp1/documentaion/Screenshot%20(159).png

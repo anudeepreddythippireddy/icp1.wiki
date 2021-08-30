@@ -12,3 +12,8 @@ Now create a branch called "newbranch" and then make a pull request to merge ont
 ![](https://github.com/anudeepreddythippireddy/icp1/blob/main/Webprogramming%20fall%202021/icp1/documentaion/Screenshot%20(157).png)
 ![](https://github.com/anudeepreddythippireddy/icp1/blob/main/Webprogramming%20fall%202021/icp1/documentaion/Screenshot%20(158).png)
 ![](https://github.com/anudeepreddythippireddy/icp1/blob/main/Webprogramming%20fall%202021/icp1/documentaion/Screenshot%20(159).png)
+ 
+ Fork an external repository by clicking on the fork. here I am forking a repository called angular.
+![](https://github.com/anudeepreddythippireddy/icp1/blob/main/Webprogramming%20fall%202021/icp1/documentaion/Screenshot%20(160).png)
+![](https://github.com/anudeepreddythippireddy/icp1/blob/main/Webprogramming%20fall%202021/icp1/documentaion/Screenshot%20(161).png)
+

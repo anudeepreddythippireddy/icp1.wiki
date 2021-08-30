@@ -5,5 +5,5 @@ Firstly, a GitHub account has to be created. I already have a git account so I a
 ![](https://github.com/anudeepreddythippireddy/icp1/blob/main/Webprogramming%20fall%202021/icp1/documentaion/Screenshot%20(155).png)
 
 Now using the head element type hello web in the HTML template.
-Lastly, push all the changes saved into the repository using the git push origin main where it is pushed to the main branch.
+Lastly, push all the changes saved into the repository using the "git push origin main" where it is pushed to the main branch.
 ![](https://github.com/anudeepreddythippireddy/icp1/blob/main/Webprogramming%20fall%202021/icp1/documentaion/Screenshot%20(156).png)

@@ -26,5 +26,6 @@ Creating a cube-shaped color grid.
 Create a 'cube-shaped color grid' using HTML <div>, <span> elements and CSS elements.
 The color grid has to be 70 * 70. The cubes should be aligned centrally.
 ![](https://github.com/anudeepreddythippireddy/icp1/blob/main/Webprogramming%20fall%202021/ICP2/Documentation/Screenshot%20(167).png)
+https://github.com/anudeepreddythippireddy/icp1/blob/main/Webprogramming%20fall%202021/ICP2/Documentation/Screenshot%20(168).png
 
 

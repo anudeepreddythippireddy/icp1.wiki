@@ -2,6 +2,9 @@ icp2
 
 The ICP has three tasks. Each task is explained briefly in this file.
 
+The explanation is given in the below link.
+ https://youtu.be/zRTNuUv1rys
+
 Task 1:
 An HTML page is created which contains paragraphs, heading, ordered list, an unordered list.
 Images are also inserted and a tag is inserted where the image redirects to another page.

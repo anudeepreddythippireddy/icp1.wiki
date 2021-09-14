@@ -1,4 +1,8 @@
 Task 1
+Video link is 
+
+https://youtu.be/2IGqPXhH0y8
+
 Task 1 is about building a game called rock paper scissors.
 When you choose one, the computer automatically chooses the other and the winner will be displayed on the screen.
 I have done this using HTML, CSS, and javascript.

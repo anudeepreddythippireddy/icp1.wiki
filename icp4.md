@@ -1,3 +1,6 @@
+The Video link is:
+https://youtu.be/4qEDiacaO9k
+
 # Task 1: Hover image task
 Html and CSS code are provided in the source code. We have to use javascript in this task. When the user mouse hovers on the image, it should change the background of the empty frame with relevant images and text. for example below is the page created initially.
 ![](https://github.com/anudeepreddythippireddy/icp1/blob/main/Webprogramming%20fall%202021/icp4/documentation/Screenshot%20(183).png)

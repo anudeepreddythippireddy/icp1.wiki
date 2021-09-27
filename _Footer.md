@@ -1,6 +1,8 @@
 This is wiki of ICP5
 In this ICP, a todo list and a timer module using Angular are demonstrated.
+
 Source code: https://github.com/anudeepreddythippireddy/icp1/tree/main/Webprogramming%20fall%202021/Web_ICP5
+
 video link: https://youtu.be/pGmuQ4pXHeo
 
 Initially, we start with the index.html file is the todo app folder. Then, we create a component named App timer. the component.ts file which contains core functoinality is being demonstrated, here data-time evaluation and the computation of days,hours, minutes and seconds is being done.

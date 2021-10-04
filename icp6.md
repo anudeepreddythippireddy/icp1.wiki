@@ -1,5 +1,6 @@
 Introduction to routers, services, HTTP, and RESTful APIs in Angular. We will be using 2 APIs called Foursquare and EDAMAM in our application.
-
+github link: https://github.com/anudeepreddythippireddy/icp1/tree/main/Webprogramming%20fall%202021/ICP6/place-recipe-search
+video link: https://youtu.be/gMulcdWSowU
 Foursquare API
 
 Sign-up an account to use API (https://foursquare.com/developers/apps)

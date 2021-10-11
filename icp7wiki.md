@@ -2,9 +2,17 @@
 ## ICP 7
 ICP GROUP 19
 Name-- Anudeep reddy Thippireddy
+
 email- atf9d@umsystem.edu
 
+Partner details
+
+Name-Rohith reddy chananagari prabhaker
+Email- rcfkf@umsystem.edu
+
 githublink-- https://github.com/anudeepreddythippireddy/icp1/tree/main/Webprogramming%20fall%202021/ICP7/Source
+
+Video link-- https://youtu.be/R1cKE4oZUEo
 
 
 ## Database manodb connection:

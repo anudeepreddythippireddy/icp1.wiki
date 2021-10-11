@@ -21,3 +21,9 @@ The node is used to connect to the database and accepts all the requests one-by-
 Adding books is done using the details taken from the user and making an API call to add the book to the database.
 ![](https://github.com/anudeepreddythippireddy/icp1/blob/main/Webprogramming%20fall%202021/ICP7/Source/documents/Screenshot%20(203).png)
 The details of the book are fetched on ngOnInit() lifecycle method and shown to the user and the user can edit the details and hit on save to update the details of that book.
+![](https://github.com/anudeepreddythippireddy/icp1/blob/main/Webprogramming%20fall%202021/ICP7/Source/documents/Screenshot%20(204).png)
+
+The output is as follows
+![](https://github.com/anudeepreddythippireddy/icp1/blob/main/Webprogramming%20fall%202021/ICP7/Source/documents/Screenshot%20(199).png)
+![](https://github.com/anudeepreddythippireddy/icp1/blob/main/Webprogramming%20fall%202021/ICP7/Source/documents/Screenshot%20(200).png)
+![](https://github.com/anudeepreddythippireddy/icp1/blob/main/Webprogramming%20fall%202021/ICP7/Source/documents/Screenshot%20(201).png)

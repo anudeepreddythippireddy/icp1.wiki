@@ -10,7 +10,7 @@
 
 * Partner Name : Rohith reddy Chananagari Prabhakar
 * Partner Email: rcfkfm@umsystem.edu
-* Partner Repository: https://github.com/UMKC-APL-WebMobileProgramming/ICP8-ravi4080
+* Partner Repository: https://github.com/UMKC-APL-WebMobileProgramming/ICP8-Rohit998
 
 ## My Report ,Source code and video links :
 

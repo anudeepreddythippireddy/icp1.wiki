@@ -45,15 +45,15 @@ Following code snippet refers to the MainActivity.java where the we have written
 
 Following code snippet refers to the NewActivity.java where this contains the logic for the second page which will be navigated by user once after clicking login page. This contains logic to logout from the account.!![](https://github.com/UMKC-APL-WebMobileProgramming/ICP8-anudeepreddythippireddy/blob/main/Documentation/secondimage.png)
 
-Following code snippet displays the layout design of the main page. Here, we can edit all the properties of the html components like button, textbox, textfield, etc., As this task belongs to login activity, we will have an option to select the "Login Activity" page layout while creating new application. However, there will be only few default page layouts which are generally used in android applications.![](https://github.com/UMKC-APL-WebMobileProgramming/ICP8-anudeepreddythippireddy/blob/main/Documentation/third.png)
+Following code snippet displays the layout design of the main page. Here, we can edit all the properties of the html components like button, textbox, textfield, etc., As this task belongs to login activity, we will have an option to select the "Login Activity" page layout while creating new application. However, there will be only few default page layouts which are generally used in android applications.![](https://github.com/UMKC-APL-WebMobileProgramming/ICP8-anudeepreddythippireddy/blob/main/Documentation/fourth.png)
 
-Following page is related to "new_activity" page where we have setup for navigation when user logins with correct credentials.![](https://github.com/UMKC-APL-WebMobileProgramming/ICP8-anudeepreddythippireddy/blob/main/Documentation/fourth.png)
+Following page is related to "new_activity" page where we have setup for navigation when user logins with correct credentials.![](https://github.com/UMKC-APL-WebMobileProgramming/ICP8-anudeepreddythippireddy/blob/main/Documentation/fifth.png)
 ### Output Screens of Mobile Application
 Following image displays the initial login page without credentials
-![](https://github.com/UMKC-APL-WebMobileProgramming/ICP8-anudeepreddythippireddy/blob/main/Documentation/fifth.png)
-Following image displays the login page when credentials entered
 ![](https://github.com/UMKC-APL-WebMobileProgramming/ICP8-anudeepreddythippireddy/blob/main/Documentation/sixth.png)
-Following image displays the navigated page once after entering correct login credentials and clicking LOGIN button. This page displays *Login Successful* message.
+Following image displays the login page when credentials entered
 ![](https://github.com/UMKC-APL-WebMobileProgramming/ICP8-anudeepreddythippireddy/blob/main/Documentation/seventh.png)
+Following image displays the navigated page once after entering correct login credentials and clicking LOGIN button. This page displays *Login Successful* message.
+![](https://github.com/UMKC-APL-WebMobileProgramming/ICP8-anudeepreddythippireddy/blob/main/Documentation/eight.png)
 Following page displays the initial login page when LOGOUT button is clicked.
 ![](https://github.com/UMKC-APL-WebMobileProgramming/ICP8-anudeepreddythippireddy/blob/main/Documentation/NINTH.png)

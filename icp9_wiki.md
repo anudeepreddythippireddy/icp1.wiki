@@ -10,15 +10,15 @@
 
 * Partner Name : Rohith reddy Chananagari Prabhakar
 * Partner Email: rcfkfm@umsystem.edu
-* Partner Repository: https://github.com/UMKC-APL-WebMobileProgramming/ICP8-Rohit998
+* Partner Repository: https://github.com/UMKC-APL-WebMobileProgramming/ICP9-Rohit998
 
 ## My Report ,Source code and video links :
 
-* Github Link: [PRIVATE REPO](https://github.com/UMKC-APL-WebMobileProgramming/ICP8-anudeepreddythippireddy)
+* Github Link: [PRIVATE REPO](https://github.com/UMKC-APL-WebMobileProgramming/ICP9-anudeepreddythippireddy)
 
-* Video Link: [VIDEO](https://umsystem.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=694fd884-8733-4312-a6c8-adcc00c15471)
+* Video Link: [VIDEO](https://umsystem.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=68e85e79-f9b3-4716-ad8a-add30093419c)
 
-* Wiki Link: [wiki link](https://github.com/anudeepreddythippireddy/icp1/wiki/icp8-wiki)
+* Wiki Link: [wiki link](https://github.com/anudeepreddythippireddy/icp1/wiki/icp9_wiki)
 
 <br>
 <br>
@@ -27,4 +27,16 @@
 <br>
 Following URL works as guide for installing Android Studio <br>
 Install Android Studio [Android Studio](https://developer.android.com/studio/index.html)
-<br>
+<be>
+
+
+![](https://github.com/UMKC-APL-WebMobileProgramming/ICP9-anudeepreddythippireddy/blob/main/scrnts/image1.png)
+![](https://github.com/UMKC-APL-WebMobileProgramming/ICP9-anudeepreddythippireddy/blob/main/scrnts/2.png)
+![](https://github.com/UMKC-APL-WebMobileProgramming/ICP9-anudeepreddythippireddy/blob/main/scrnts/3.png)
+![](https://github.com/UMKC-APL-WebMobileProgramming/ICP9-anudeepreddythippireddy/blob/main/scrnts/4.png)
+![](https://github.com/UMKC-APL-WebMobileProgramming/ICP9-anudeepreddythippireddy/blob/main/scrnts/5.png)
+![](https://github.com/UMKC-APL-WebMobileProgramming/ICP9-anudeepreddythippireddy/blob/main/scrnts/6.png)
+![](https://github.com/UMKC-APL-WebMobileProgramming/ICP9-anudeepreddythippireddy/blob/main/scrnts/7.png)
+![](https://github.com/UMKC-APL-WebMobileProgramming/ICP9-anudeepreddythippireddy/blob/main/scrnts/8.png)
+
+

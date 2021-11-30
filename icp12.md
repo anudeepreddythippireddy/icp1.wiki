@@ -30,5 +30,16 @@ SQLLITE
 Firebase:
 Delete or update the record.
 
+![](https://github.com/UMKC-APL-WebMobileProgramming/ICP12-anudeepreddythippireddy/blob/main/source/screenshots/5.png)
+![](https://github.com/UMKC-APL-WebMobileProgramming/ICP12-anudeepreddythippireddy/blob/main/source/screenshots/6.png)
+![](https://github.com/UMKC-APL-WebMobileProgramming/ICP12-anudeepreddythippireddy/blob/main/source/screenshots/7.png)
+![](https://github.com/UMKC-APL-WebMobileProgramming/ICP12-anudeepreddythippireddy/blob/main/source/screenshots/9.png)
+![](https://github.com/UMKC-APL-WebMobileProgramming/ICP12-anudeepreddythippireddy/blob/main/source/screenshots/10.png)
+![](https://github.com/UMKC-APL-WebMobileProgramming/ICP12-anudeepreddythippireddy/blob/main/source/screenshots/1.png)
+![](https://github.com/UMKC-APL-WebMobileProgramming/ICP12-anudeepreddythippireddy/blob/main/source/screenshots/2.png)
+![](https://github.com/UMKC-APL-WebMobileProgramming/ICP12-anudeepreddythippireddy/blob/main/source/screenshots/3.png)
+![](https://github.com/UMKC-APL-WebMobileProgramming/ICP12-anudeepreddythippireddy/blob/main/source/screenshots/4.png)
+![](https://github.com/UMKC-APL-WebMobileProgramming/ICP12-anudeepreddythippireddy/blob/main/source/screenshots/11.png)
+
 
 
